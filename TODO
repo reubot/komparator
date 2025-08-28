@@ -1,0 +1,21 @@
+KNOWN BUGS:
+===========
+
+- documentation not up to date
+
+BUGS / FEATURES IN KDE / QT:
+============================
+- changing foreground / background brush for qtreewidgetitem does not do any repaint (treeWidget()->update() or repaint() does not help).
+
+
+TODO:
+=====
+
+! Update documentation
+! movie not always running?
+
+- Optimize look of compare dialog
+
++ Passive message always pop up when trashing / deleting files and confirmation dialog is enabled (which steals focus)
+  (and other things that have any warning etc. dialog).
++ Clean up link handling (AND handle them the same way with and without locate)

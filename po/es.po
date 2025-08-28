@@ -1,0 +1,1819 @@
+# translation of the source to Espanish.
+# This file is put in the public domain.
+#
+# Georg Hennig <georg@hennigbuam.de>, 2006, 2007, 2008, 2010, 2012.
+# Lucio Martínez <lucio.martinez@live.com>, 2012.
+msgid ""
+msgstr ""
+"Project-Id-Version: es\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2013-04-09 21:37+0200\n"
+"PO-Revision-Date: 2012-07-29 15:58+0200\n"
+"Last-Translator: Georg Hennig <georg@hennigbuam.de>\n"
+"Language-Team: Spanish <kde-i18n-de@kde.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 1.4\n"
+
+#: kfileitemext.cpp:219 kfileitemext.cpp:319
+msgid "Error getting md5 sum of local file %1."
+msgstr "Error al obteniendo la suma md5 del archivo local %1."
+
+#: kfileitemext.cpp:220 kfileitemext.cpp:272
+msgid "Error while calculating md5 checksum"
+msgstr "Error al calcular comprobación md5"
+
+#: kfileitemext.cpp:271 kfileitemext.cpp:343
+msgid "Opening temporary file %1 failed. MD5 checksum won't be correct."
+msgstr ""
+"Apertura de archivo temporal %1 fallida.La comprobación MD5 no debe ser "
+"correcta."
+
+#: kfileitemext.cpp:320
+msgid "Error while calculating md5 sum"
+msgstr "Error al calcular la suma md5"
+
+#: kfileitemext.cpp:357
+msgid "Download of %1 to %2 failed."
+msgstr "Descarga del %1 al %2 fallida."
+
+#: komparatorcomparejob.cpp:124
+msgid "Searching for duplicates..."
+msgstr "Buscando por duplicados..."
+
+#: komparatorcomparejob.cpp:202
+msgid "Appending duplicates to list view..."
+msgstr "Adjuntando duplicados a la lista..."
+
+#: komparatorcomparejob.cpp:228
+msgid "Searching for missing / newer files..."
+msgstr "Buscando archivos perdidos o recientes..."
+
+#: komparatorcomparejob.cpp:263
+msgid "Appending missing / newer files to list views..."
+msgstr "Adjuntando archivos perdidos o recientes a la lista"
+
+#: komparatorcomparejob.cpp:590 komparatorcomparejob.cpp:598
+msgid "Error opening file %1."
+msgstr "Error al abrir el archivo %1."
+
+#: komparatorcomparejob.cpp:590 komparatorcomparejob.cpp:598
+msgid "Error while comparing files"
+msgstr "Error al comparar archivos"
+
+#: komparatordynamicerrordialog.cpp:31 komparedialog.cpp:50
+msgid "File compare dialog"
+msgstr "Dialogo de comparación de archivo"
+
+#: komparatordynamicerrordialog.cpp:34
+msgid "Komparator4"
+msgstr "Komparator4"
+
+#: komparatoremptydirectoriesjob.cpp:36 komparatorwidget.cpp:4480
+msgid "Searching for empty directories..."
+msgstr "Buscando por directorios vacíos..."
+
+#: komparatorfilefilter.cpp:156
+msgid "Name:"
+msgstr "Nombre:"
+
+#: komparatorfilefilter.cpp:161 komparedialog.cpp:255
+msgid "Path:"
+msgstr "Camino:"
+
+#: komparatorfilefilter.cpp:166 komparedialog.cpp:259
+msgid "Owner:"
+msgstr "Propietario:"
+
+#: komparatorfilefilter.cpp:171 komparedialog.cpp:260
+msgid "Group:"
+msgstr "Grupo:"
+
+#: komparatorfilefilter.cpp:190
+msgid "Size between"
+msgstr "Tamaño entre"
+
+#: komparatorfilefilter.cpp:195 komparatorfilefilter.cpp:206
+#: komparatorwidget.cpp:135
+msgid "Byte(s)"
+msgstr "Byte(s)"
+
+#: komparatorfilefilter.cpp:196 komparatorfilefilter.cpp:207
+#: komparatorwidget.cpp:136
+msgid "KB"
+msgstr "KB"
+
+#. i18n: file: komparatorwidgetbase.ui:284
+#. i18n: ectx: property (text), widget (QLabel, MB_TextLabel)
+#: komparatorfilefilter.cpp:197 komparatorfilefilter.cpp:208
+#: komparatorwidget.cpp:137 rc.cpp:48
+msgid "MB"
+msgstr "MB"
+
+#: komparatorfilefilter.cpp:198 komparatorfilefilter.cpp:209
+#: komparatorwidget.cpp:138
+msgid "GB"
+msgstr "GB"
+
+#. i18n: file: komparatorwidgetbase.ui:525
+#. i18n: ectx: property (text), widget (QLabel, and_TextLabel)
+#: komparatorfilefilter.cpp:199 rc.cpp:78
+msgid "and"
+msgstr "y"
+
+#. i18n: file: komparatorwidgetbase.ui:434
+#. i18n: ectx: property (text), widget (QLabel, modifiedOrCreated_TextLabel)
+#: komparatorfilefilter.cpp:221 rc.cpp:69
+msgid "Modified or created"
+msgstr "Modificado o creado"
+
+#: komparatorfilefilter.cpp:234
+msgid "Reset all filters to default values"
+msgstr "Reiniciar todos los filtros a valores iniciales"
+
+#: komparatorfilefilter.cpp:236
+msgid ""
+"Apply filters automatically with every change that is made, otherwise only, "
+"if the filter dialog is closed"
+msgstr ""
+"Aplicar filtros automáticamente con cada cambio que se realiza, de lo "
+"contrario solo, si el dialogo de filtro es cerrado"
+
+#: komparatorfilefilter.cpp:238
+msgid "File name contains..."
+msgstr "El nombre del archivo contiene..."
+
+#: komparatorfilefilter.cpp:240
+msgid "Path contains..."
+msgstr "El directorio contiene..."
+
+#: komparatorfilefilter.cpp:242
+msgid "Owner contains..."
+msgstr "El propietario contiene..."
+
+#: komparatorfilefilter.cpp:244
+msgid "Group contains..."
+msgstr "El grupo contiene..."
+
+#: komparatorfilefilter.cpp:246
+msgid "Minimum size of files to be displayed"
+msgstr "Tamaño mínimo de los archivos a mostrar"
+
+#: komparatorfilefilter.cpp:249
+msgid "Maximum size of files to be displayed"
+msgstr "Tamaño máximo de los archivos a mostrar"
+
+#: komparatorfilefilter.cpp:252
+msgid "Files created or modified on..."
+msgstr "Archivos creados o modificados sobre"
+
+#: komparatorfilefilter.cpp:273
+msgid "Real newer files"
+msgstr "Archivos recientes"
+
+#: komparatorfilefilter.cpp:277
+msgid "Newer but equal files"
+msgstr "Archivos recientes pero iguales"
+
+#: komparatorfilefilter.cpp:281
+msgid "Different files with same time stamp"
+msgstr "Archivos diferentes pero con misma fecha"
+
+#: komparatorfilefilter.cpp:286
+msgid "Files which are different and one is newer than the other"
+msgstr "Archivos que son diferentes y uno es más reciente que el otro"
+
+#: komparatorfilefilter.cpp:288
+msgid "Files which are equal but one is newer than the other"
+msgstr "Archivos que son iguales pero uno es mas reciente que el otro"
+
+#: komparatorfilefilter.cpp:290
+msgid "Files which are different but have the same time stamp"
+msgstr "Archivos que son diferentes pero tienen la misma fecha"
+
+#: komparatorfilefilter.cpp:299
+msgid "Duplicate files pairs"
+msgstr "Archivos pares duplicados"
+
+#: komparatorfilefilter.cpp:303
+msgid "Multiple duplicates"
+msgstr "Varios duplicados"
+
+#: komparatorfilefilter.cpp:308
+msgid ""
+"Files that have one duplicate in the other parent url and the same relative "
+"path"
+msgstr ""
+"Archivos que tienen un duplicado en el directorio padre del otro URLy la "
+"misma relación del directorio"
+
+#: komparatorfilefilter.cpp:310
+msgid "Files that have several duplicates and/or different relative paths"
+msgstr ""
+"Archivos que tienen varios duplicados y/o diferentesdirectorios relativos"
+
+#: komparatorpreset.cpp:52
+msgid "default"
+msgstr "por defecto"
+
+#: komparatorpreset.cpp:250
+msgid "Add preset"
+msgstr "Añadir preselección"
+
+#: komparatorpreset.cpp:257
+msgid "Name of your new preset:"
+msgstr "Nombre de tu nueva preselección:"
+
+#: komparatorpreset.cpp:263
+msgid "Name of your preset:"
+msgstr "Nombre de tu preselección:"
+
+#. i18n: file: komparatorwidgetbase.ui:1156
+#. i18n: ectx: property (text), widget (QLabel, url1_TextLabel)
+#: komparatorpreset.cpp:269 rc.cpp:148
+msgid "Left URL:"
+msgstr "URL de la izquierda:"
+
+#: komparatorpreset.cpp:277 komparatorpreset.cpp:288
+msgid "Old URL:"
+msgstr "URL vieja:"
+
+#. i18n: file: komparatorwidgetbase.ui:1213
+#. i18n: ectx: property (text), widget (QLabel, url2_TextLabel)
+#: komparatorpreset.cpp:280 rc.cpp:151
+msgid "Right URL:"
+msgstr "URL de la derecha:"
+
+#: komparatorurllist.cpp:81
+msgid "Virtual subdirectories..."
+msgstr "Subdirectorios virtuales..."
+
+#: komparatorurllist.cpp:118
+msgid "Add an url to the list"
+msgstr "Agregar una URL a la lista"
+
+#: komparatorurllist.cpp:120
+msgid "Remove the selected url from the list"
+msgstr "Quitar la URL seleccionada de la lista"
+
+#: komparatorurllist.cpp:122
+msgid "Clears all urls from the list"
+msgstr "Limpiar todas las URLs desde la lista"
+
+#: komparatorwidget.cpp:130
+msgid "(none)"
+msgstr "(ninguno)"
+
+#: komparatorwidget.cpp:131
+msgid "At Least"
+msgstr "Al menos"
+
+#: komparatorwidget.cpp:132
+msgid "At Most"
+msgstr "A lo sumo"
+
+#: komparatorwidget.cpp:133
+msgid "Equal To"
+msgstr "Igual a "
+
+#: komparatorwidget.cpp:140
+msgid "Minute(s)"
+msgstr "Minuto(s)"
+
+#: komparatorwidget.cpp:141
+msgid "Hour(s)"
+msgstr "Hora(s)"
+
+#: komparatorwidget.cpp:142
+msgid "Day(s)"
+msgstr "Día(s)"
+
+#: komparatorwidget.cpp:143
+msgid "Month(s)"
+msgstr "Mes(es)"
+
+#: komparatorwidget.cpp:144
+msgid "Year(s)"
+msgstr "Año(s)"
+
+#. i18n: file: komparatorwidgetbase.ui:2503
+#. i18n: ectx: property (text), widget (QLabel, status_Label)
+#: komparatorwidget.cpp:454 komparatorwidget.cpp:1266 rc.cpp:385
+msgid "Ready."
+msgstr "Preparado."
+
+#: komparatorwidget.cpp:460
+msgid ""
+"<qt>Enter the filename you are looking for. <br>Alternatives may be "
+"separated by a semicolon \";\".<br><br>The filename may contain the "
+"following special characters:<ul><li><b>?</b> matches any single character</"
+"li><li><b>*</b> matches zero or more of any characters</li><li><b>[...]</b> "
+"matches any of the characters in braces</li></ul><br>Example searches:"
+"<ul><li><b>*.kwd;*.txt</b> finds all files ending with .kwd or .txt</"
+"li><li><b>go[dt]</b> finds god and got</li><li><b>Hel?o</b> finds all files "
+"that start with \"Hel\" and end with \"o\", having one character in between</"
+"li><li><b>My Document.kwd</b> finds a file of exactly that name</li></ul></"
+"qt>"
+msgstr ""
+"<qt>Ingrese el nombre del archivo que busca. <br>Separa los nombres con "
+"punto y coma \";\".<br><br>El nombre del archivo puede contener los "
+"siguientes caracteres especiales:<ul><li><b>?</b> coincidecon cualquier "
+"caracter individual</li><li><b>*</b> coincide con cero o más de los "
+"caracteres</li><li><b>[...]</b> coincide con alguno de los caracteres entre "
+"llaves</li></ul><br>Ejemplos de búsquedas:<ul><li><b>*.kwd;*.txt</b> buscar "
+"todos los archivos terminados en .kwd o .txt</li><li><b>ir[dt]</b> buscar "
+"god and got</li><li><b>Hel?o</b> buscar todos los archivos que comiencen en "
+"\"Hel\" y terminen en \"o\", tenga un caracter entre ambos</li><li><b>My "
+"Document.kwd</b> buscar archivos con ese nombre</li></ul></qt>"
+
+#: komparatorwidget.cpp:480
+msgid ""
+"<qt>Enter the filename you want to exclude from your search. "
+"<br>Alternatives may be separated by a semicolon \";\".<br><br>The filename "
+"may not contain the following special characters:<ul><li><b>?</b> matches "
+"any single character</li><li><b>*</b> matches zero or more of any "
+"characters</li><li><b>[...]</b> matches any of the characters in braces</"
+"li></ul><br>Example searches:<ul><li><b>*.kwd;*.txt</b> excludes all files "
+"ending with .kwd or .txt</li><li><b>go[dt]</b> excludes god and got</"
+"li><li><b>Hel?o</b> excludes all files that start with \"Hel\" and end with "
+"\"o\", having one character in between</li><li><b>My Document.kwd</b> "
+"excludes all files with exactly that name</li></ul></qt>"
+msgstr ""
+"<qt>Ingresa el nombre del archivo que quieres excluir de tu búsqueda. "
+"<br>Separa los nombres con punto y coma \";\".<br><br>El nombre del archivo "
+"no puede contener los siguientes caracteres especiales:<ul><li><b>?</b> "
+"coincide con cualquier caracter</li><li><b>*</b> coincide con cero o más de "
+"los caracteres</li><li><b>[...]</b> coincide con alguno de los caracteres "
+"entre llaves</li></ul><br>Ejemplo de búsquedas:<ul><li><b>*.kwd;*.txt</b> "
+"excluir todos los archivos que terminen en .kwd or .txt</li><li><b>ir[dt]</"
+"b> excluir god and got</li><li><b>Hel?o</b> excluir todos los archivos que "
+"empiecen en \"Hel\" y terminen en \"o\", tenga un caracter entre ambos</"
+"li><li><b>My Document.kwd</b> excluir todos los archivos con el mismo "
+"nombre</li></ul></qt>"
+
+#: komparatorwidget.cpp:500
+msgid ""
+"<qt>Restrict the search result by file size. Only files matching these "
+"settings are found (and considered in duplicates, missing and newer search)."
+"<br><ul><li><i>(none)</i>: No restriction, all files are found. (default)</"
+"li><li><i>At Least</i>: Files equal to or bigger than the specified size are "
+"found.</li><li><i>At Most</i>:Files equal to or smaller than the specified "
+"size are found.</li><li><i>Equal To</i>: Files equal to the specified size "
+"are found.</li></ul>The file size selected in the combo box (bytes, KB, MB) "
+"are not rounded off.<br>Therefore a selected size of <i>42 KB</i> will only "
+"match files, that have exactly the size <i>42*1024 = 43008 bytes</i>.</qt>"
+msgstr ""
+"<qt>Filtrar la búsqueda por el tamaño del archivo. Encontrar únicamente los "
+"archivos que coincidan con estas configuraciones (y tener en cuenta los "
+"duplicados, perdidos y más recientes de búsqueda).<br><ul><li><i>(vacio)</"
+"i>: Sin restricción, todos los archivos son encontrados. (por defecto)</"
+"li><li><i>Al menos</i>: Se encuentran archivos de igual o mayor tamaño que "
+"el especifico.</li><li><i>A lo sumo</i>:Se encuentran archivos de igual o "
+"menor tamaño que el especifico.</li><li><i>Igual a</i>: Se encuentran "
+"archivos de igual tamaño que el especifico.</li></ul>El tamaño del archivo "
+"seleccionado en el cuadro combinado (bytes, KB, MB) no se redondean.<br>Por "
+"lo cuál un tamaño seleccionado de <i>42 KB</i> solo coincidirá con archivos "
+"que tengan exactamente el tamaño <i>42*1024 = 43008 bytes</i>.</qt>"
+
+#: komparatorwidget.cpp:518
+msgid ""
+"<qt>Restrict the search result by creation or modification time. On remote / "
+"not *nix file systems, this might not be displayed correctly, as copying can "
+"change the modification time on these systems.<br><ul><li><i>any</i>: No "
+"restriction. (default)</li><li><i>between date x and date y</i>: Files that "
+"were created or modified between date x and date y are found (including date "
+"x and y).</li><li><i>during the last z ...</i>: Files that were created or "
+"modified during the last z minutes, hours, days, months or years are found, "
+"including the current minute, hour, day, month, year. This means, if you are "
+"searching on 10th of July for files created or modified during the last 5 "
+"days, files from 6th of July are found but not from 5th.</li></ul></qt>"
+msgstr ""
+"Filtrar la búsqueda según la fecha de creación o modificación. En los "
+"sistemas de archivos remotos no *nix, esto puede no ser correcto, ya que la "
+"copia puede cambiar la fecha de modificación en estos sistemas."
+"<br><ul><li><i>cualquiera</i>: Sin filtro. (por defecto)</li><li><i> entre "
+"la fecha X y la Y: Se encuentran archivos creados o modificados entre la "
+"fecha X y la Y (inclusive).</li><li><i>Durante los últimos Z ...</i>: Se "
+"encuentran archivos creados o modificados durante los últimos Z minutos, "
+"horas, días, meses o años, incluyendo el minuto, hora, día mes, año actual. "
+"Esto signifíca, si estas buscando desde el 10 de Julio para los archivos "
+"creados o modificados durante los últimos 5 días, se encuentran los del 6 de "
+"Julio pero no los del 5.</li></ul></qt>"
+
+#: komparatorwidget.cpp:542
+msgid ""
+"<qt>Presets can simplify your life, if you perform a specific kind of search "
+"regularly. Choosing a preset will set the gui to the preset's settings. If "
+"the preset has empty urls, the current urls aren't changed, if it is "
+"selected.<br>You can<br><br><ul><img src=\"%1\">&nbsp;<i>Add a preset</i>: "
+"All current settings will be saved as they are. You can choose a name for "
+"the preset (that will be displayed in the combo box), and the urls. If urls "
+"are given, choosing the preset later will set the url fields to these urls. "
+"If the given urls are empty, choosing the preset won't change the currently "
+"selected urls.</ul><br><ul><img src=\"%2\">&nbsp;<i>Save to the current "
+"preset</i>: Overwrite the currently selected preset by the current settings "
+"of the GUI. You cannot change the name but the urls.</ul><br><ul><img src="
+"\"%3\">&nbsp;<i>Remove the current preset</i>: Remove the current preset "
+"selecting the preset above.</ul><br>Please note that no changes can be done "
+"to the <i>default</i> preset.</qt>"
+msgstr ""
+"Los ajustes preestablecidos pueden ayudarte si realizas un tipo de búsqueda "
+"específica regularmente. Eligiendo un ajuste preestablecido podrás "
+"establecer los parámetros a la configuración predeterminada. Si el ajuste "
+"preestablecido tiene URLs vacías, las URLs actuales no se modifican si se "
+"seleccionan.<br>Tu puedes<br><br><ul><img src=\"%1\">&nbsp;<i>Agregar un "
+"ajuste preestablecido</i>: Todas las configuraciones actuales serán "
+"guardadas como están. Puedes elegir un nombre por el ajuste preestablecido "
+"(que se mostrara en el cuadro combinado), y las URLs. Si figuran URLs, "
+"eligiendo el ajuste preestablecido establecerá el campo de la URL a estas "
+"URLs. Si las URL actuales están vacías, eligiendo el ajuste preestablecido, "
+"no cambiara las URLs actuales seleccionadas.</ul><br><ul><img src="
+"\"%2\">&nbsp;<i>Guardar al ajuste preestablecido actual</i>: Sobre escribir "
+"el ajuste preestablecido actual por las configuraciones actuales de la "
+"Interfaz Gráfica de Usuario. No puedes cambiar el nombre sino las URLs.</"
+"ul><br><ul><img src=\"%3\">&nbsp;<i>Quitar el ajuste preestablecido actual</"
+"i>: Quitar el ajuste preestablecido seleccionando el ajuste preestablecido "
+"previo.</ul><br>Por favor, note que no puede realizar cambios al ajuste "
+"preestablecido <i>por defecto</i>.</qt>"
+
+#: komparatorwidget.cpp:563
+msgid ""
+"<qt>When comparing files by file size, don't find empty files, because they "
+"are equal by file size, checksum and binary comparison anyway.</qt>"
+msgstr ""
+"<qt>Al comparar los archivos por tamaño del archivo no se encuentran "
+"archivos vacíos, porque son iguales por el tamaño, suma de comprobación y "
+"binaria en cualquier caso.</qt>"
+
+#: komparatorwidget.cpp:569
+msgid ""
+"<qt>Disable search for duplicate files by file size. In this case, duplicate "
+"files are only found by sub-path in their respective directory.</qt>"
+msgstr ""
+"<qt>Desactivar la búsqueda de archivos duplicados por tamaño del archivo. En "
+"este caso, los duplicados del archivo sólo se encuentran por sub-ruta en su "
+"directorio correspondiente.</qt>"
+
+#: komparatorwidget.cpp:576
+msgid ""
+"<qt>Confirm duplicate files matches (found by <i>size comparison</i>) by MD5 "
+"checksum. Remote files must be downloaded for MD5 checksum. Calculating the "
+"checksum is slow on large files.</qt>"
+msgstr ""
+"<qt>Confirmar los archivos duplicados (encontrados por <i>comparación de "
+"tamaño</i>) por comprobación MD5. Los archivos remotos deben ser descargados "
+"para la comprobación MD5. El calculo de la comprobación de suma es lenta con "
+"archivos de gran tamaño.</qt>"
+
+#: komparatorwidget.cpp:582
+msgid ""
+"<qt>Confirm duplicate files matches (found by <i>size comparison</i> and "
+"<i>MD5 checksum</i>) binary comparison. Remote files must be downloaded for "
+"binary comparison. Comparing the files is very slow on large files. "
+"Therefore, you can restrict binary comparison to small files.</qt>"
+msgstr ""
+"<qt>Confirmar los archivos duplicados (encontrados por <i>comparación de "
+"tamaño</i> y <i>comprobación MD5</i>) comparación binaria. Los archivos "
+"remotos deben ser descargados para la comparación binaria. La comparación de "
+"los archivos es lenta con archivos de gran tamaño.</qt>Por lo tanto, puede "
+"restringir la comparación binaria para archivos pequeños.</qt>"
+
+#: komparatorwidget.cpp:593
+msgid ""
+"<qt>Only find duplicates inside the right URL, disabling the left URL and "
+"therefore also the missing and newer files search.</qt>"
+msgstr ""
+"Solamente archivos duplicados dentro de la URL derecha, desactivando la URL "
+"izquierda y por lo tanto también los archivos desaparecidos y recientes de "
+"búsqueda.</qt>"
+
+#: komparatorwidget.cpp:599
+msgid ""
+"<qt>Search directories including all subdirectories.<br>Links to directories "
+"are only searched, if <i>Follow soft links</i> is enabled.</qt>"
+msgstr ""
+"<qt>Buscar directorios incluyendo todos sus subdirectorios.<br>Vínculos a "
+"directorios son únicamente buscados si <i>Follow soft links (Siga los "
+"enlaces simbólicos)</i> esta activado.</qt>"
+
+#: komparatorwidget.cpp:605
+msgid "<qt>Find hidden files and search hidden directories, too.</qt>"
+msgstr ""
+"<qt>Buscar archivos ocultos y buscar en los directorios ocultos también.</qt>"
+
+#: komparatorwidget.cpp:610
+msgid ""
+"<qt>This lets you use the files' index created by the <i>slocate</i> package "
+"to speed-up the search; remember to update the index from time to time "
+"(using <i>updatedb</i>).</qt>"
+msgstr ""
+"<qt>Esto le permite utilizar el índice los archivos creados por el paquete "
+"<i>slocate</i> para acelerar la búsqueda; recuerde actualizar el índice de "
+"tiempo a tiempo (usando <i>updatedb</i>).</qt>"
+
+#: komparatorwidget.cpp:617
+msgid ""
+"<qt>This lets you decide whether the regular expression in the <i>Regex</i> "
+"line edit are interpreted strictly or loosely regarding the letters' case."
+"<br>This also affects the comparison of relative paths and file names, and "
+"therefore the newer / missing files search result.</qt>"
+msgstr ""
+"Esto le permite decidir si la expresión regular en la línea de edición "
+"<i>Regex</i> es interpretada estrictamente o no diferencia entre May. y Min."
+"<br>Esto también afecta a la comparación de las rutas relativas y nombres de "
+"archivo, y por lo tanto a los archivos recientes / desaparecidos de búsqueda."
+"</qt>"
+
+#: komparatorwidget.cpp:625
+msgid ""
+"<qt>Any directories found during the search are checked whether they are "
+"empty, and if they are, insert them into the <i>Duplicate files</i> list.</"
+"qt>"
+msgstr ""
+"<qt>Todos los directorios encontrados durante la búsqueda son revisados si "
+"están vacíos, y si es así, se insertan dentro de la lista de <i>Archivos "
+"duplicados</i>.<qt>"
+
+#: komparatorwidget.cpp:631
+msgid ""
+"<qt>Treat soft-links as the files that they are linked to.<br>If the soft-"
+"link is a directory, search it, too.</qt>"
+msgstr ""
+"<qt>Tratar enlaces simbólicos como los archivos que están vinculados.<br>Si "
+"el enlace simbólico es un directorio, buscarlo también.</qt>"
+
+#: komparatorwidget.cpp:637
+msgid ""
+"<qt>Specify reference directory. This changes sorting of the lower duplicate "
+"files list and selects all files from the other directory, that you can "
+"easily delete the files from the other directory.</qt>"
+msgstr ""
+"Especificar directorio de referencia. Esto cambia la ordenación de las "
+"listas más bajas de archivos duplicados y selecciona todos los archivos "
+"desde el directorio de otra, que se puede borrar fácilmente los archivos "
+"desde el directorio de otra.</qt>"
+
+#: komparatorwidget.cpp:644
+msgid ""
+"<qt>All files that have duplicates are shown in this list, and, if you want "
+"to, also the first empty directory.<br><br><i>To view the duplicates</i> of "
+"a file and the file itself (or the empty directories), you need to <i>click "
+"on the respective file</i>, and the list of the files / directories will "
+"appear in the list below.<br><br>It rather by chance which file of all "
+"duplicates is shown here, it depends on the order in which the files were "
+"found.<br><br>If you want to find duplicates by file size (and MD5 checksum "
+"and binary comparison) these files might have different paths but will have "
+"the same size (or are completely equal) and therefore appear in this list."
+"<br><br><font color=black><b>Black</b></font> colored items have only one "
+"duplicate (that is in the other searched url and has the same relative "
+"path), <font color=blue><b>blue</b></font> colored ones have duplicates that "
+"are no duplicates by relative path.</qt>"
+msgstr ""
+"<qt>Todos los archivos que tienen duplicados son mostrados en esta lista y, "
+"si quieres, también el primer directorio vacío.<br><br><i>Para ver "
+"duplicados</i> de un archivo y el archivo mismo (o los directorios vacíos), "
+"necesitas <i>hacer clic en el archivo correspondiente</i>, y la lista de los "
+"archivos / directorios se mostrara en la lista a continuación.<br><br>Es más "
+"fácilpara determinar qué archivo se duplica entre todos los que se muestran "
+"aquí todo depende del orden en el que se han encontrado los archivos."
+"<br><br>Si quieres buscar duplicados por tamaño del archivo (y comprobación "
+"MD5 y comparación binaria) estos archivos pueden tener diferentes rutas pero "
+"tendrán el mismo tamaño (o son completamente iguales) y por lo tanto "
+"aparecen en esta lista.<br><br>Los elementos de color <font "
+"color=black><b>negro</b></font> tienen un único duplicado (que esta en la "
+"otra URL de búsqueda y tiene la mismo ruta relativo), los de <font "
+"color=blue><b>azul</b></font> tienen duplicados que no son duplicados por la "
+"ruta relativa.</qt>"
+
+#: komparatorwidget.cpp:661
+msgid ""
+"<qt>All duplicates of one file size (and MD5 checksum and binary comparison) "
+"are shown here (or all empty directories), depending on the selected item in "
+"the list above.<br><br>They are sorted by reference directory (selected on "
+"the right). Files that do not belong to the reference directory come first. "
+"Files from the reference directory are not selected initially, so you can "
+"easily delete the other ones.<br><br>For easier identification, files within "
+"the left url are colored <font color=#059b0a><b>green</b></font>, the other "
+"ones <font color=#0f19c8><b>blue</b></font>.</qt>"
+msgstr ""
+"<qt>Todos los duplicados de un tamaño de archivo (y comprobación MD5 y "
+"comparación binaria) se muestran aquí (o todos los directorios vacíos), "
+"dependiendo del elemento seleccionado en la lista anterior.<br><br>Están "
+"ordenados por el directorio de referencia (seleccionado a la derecha). Los "
+"archivos que no pertenecen al directorio de referencia en primer lugar.Los "
+"archivos desde el director de referencia no son seleccionados inicialmente, "
+"para que puedas eliminar los demás.<br><br>Para identificarlos fácilmente, "
+"los archivos dentro de la URL izquierda están coloreados de <font "
+"color=#059b0a><b>verde</b></font>, los otros de <font color=#0f19c8><b>azul</"
+"b></font>.</qt>"
+
+#: komparatorwidget.cpp:675 komparatorwidget.cpp:680 komparatorwidget.cpp:685
+msgid ""
+"<qt>This list displays the result of the comparison of relative paths and "
+"file names"
+msgstr ""
+"<qt>Esta lista muestra el resultado de la comparación de las rutas "
+"relativasy nombres de archivo"
+
+#: komparatorwidget.cpp:676
+msgid ""
+"All files, that exist in the left url but not in the right one, appear in "
+"this list.</qt>"
+msgstr ""
+"Todos los archivos, que están en la URL izquierda pero no en la derecha, "
+"aparecen en esta lista.</qt>"
+
+#: komparatorwidget.cpp:681
+msgid ""
+"All files that exist in the right url but not in the left one appear in this "
+"list.</qt>"
+msgstr ""
+"Todos los archivos, que están en la URL derecha pero no en la izquierda, "
+"aparecen en esta lista.</qt>"
+
+#: komparatorwidget.cpp:686
+msgid ""
+", combined with a comparison of creation / modification time and file size "
+"(and MD5 checksum and binary comparison), if you want to.<br><br>There are "
+"three different kinds of pairs of files:<ul><li><i>Two different files (by "
+"file size etc.), one newer than the other</i>: The newer file is colored "
+"<font color=black><b>black</b></font>, the older one <font "
+"color=#0f19c8><b>blue</b></font>.</li><li><i>Two equal files (by file size "
+"etc.), one newer than the other</i>: The newer file is colored <font "
+"color=black><b>black</b></font>, the older one <font "
+"color=#9128be><b>purple</b></font>.</li><li><i>Two different files with the "
+"same time stamp</i>: Both files are colored <font color=#e61e1e><b>red</b></"
+"font>, because Komparator cannot decide, which file is the desired one.</"
+"li></ul></qt>"
+msgstr ""
+", combinado con una comparación de creación / modificación de tiempo y "
+"tamaño de archivo (y comprobación MD5 y comparación binaria), si así lo "
+"quieres. <br><br>Hay tres tipos diferentes de archivos pares:<ul><li><i>Dos "
+"archivos diferentes (por tamaño de archivo, etc.), uno más nuevo que el "
+"otro</i>: El archivo más reciente tiene color <font color=black><b>negro</"
+"b></font>, el más antiguo <font color=#0f19c8><b>azul</b></font>.</"
+"li><li><i>Dos archivos iguales (por tamaño de archivo, etc.), uno más "
+"reciente que el otro</i>: El archivo más reciente tiene color <font "
+"color=black><b>negro</b></font>, el más antiguo <font "
+"color=#9128be><b>purpura</b></font>.</li><li><i>Dos archivos diferentes con "
+"la misma fecha</i>: Ambos archivos tienen color <font color=#e61e1e><b>rojo</"
+"b></font>, porque Komparator no puede decidir, cuál es el que desea.</li></"
+"ul></qt>"
+
+#: komparatorwidget.cpp:705
+msgid "<qt>Show a warning before trashing files.</qt>"
+msgstr ""
+"<qt>Mostrar una advertencia antes de enviar archivos a la papelera.</qt>"
+
+#: komparatorwidget.cpp:708
+msgid "<qt>Show a warning before deleting files.</qt>"
+msgstr "<qt>Mostrar advertencia antes de eliminar archivos.</qt>"
+
+#: komparatorwidget.cpp:711
+msgid "<qt>Show a warning before overwriting files while copying files.</qt>"
+msgstr ""
+"<qt>Mostrar advertencia antes de sobre escribir archivos al copiar archivos."
+"</qt>"
+
+#: komparatorwidget.cpp:714
+msgid "<qt>Show a warning before overwriting files while moving files.</qt>"
+msgstr ""
+"<qt>Mostrar advertencia antes de sobre escribir archivos al mover archivos.</"
+"qt>"
+
+#: komparatorwidget.cpp:717
+msgid "<qt>Show a warning before reloading the search result.</qt>"
+msgstr ""
+"<qt>Mostrar advertencia antes de actualizar el resultado de búsqueda.</qt>"
+
+#: komparatorwidget.cpp:720
+msgid "<qt>Show a warning before removing a preset.</qt>"
+msgstr ""
+"<qt>Mostrar advertencia antes de quitar una configuración predeterminada.</"
+"qt>"
+
+#: komparatorwidget.cpp:723
+msgid "<qt>Show a system tray icon.</qt>"
+msgstr "<qt>Mostrar un ícono de notificación.</qt>"
+
+#: komparatorwidget.cpp:726
+msgid ""
+"<qt>Show a passive notification when a user interaction is finished and "
+"komparator isn't the active window.</qt>"
+msgstr ""
+"<qt>Mostrar una notificación cuando una interacción del usuario termina y "
+"komparator no es la ventana activa.</qt>"
+
+#: komparatorwidget.cpp:729
+msgid ""
+"<qt>Use the komparator text color theme as described in the documentation.</"
+"qt>"
+msgstr ""
+"<qt>Usar el tema de color del texto de komparator como se describe en la "
+"documentación.</qt>"
+
+#: komparatorwidget.cpp:733
+msgid ""
+"<qt>Enable or disable tabs by clicking on the icons.<br><br><ul><img source="
+"\"%1\">&nbsp;&nbsp;&nbsp;Display search results.</ul><br><ul><img source="
+"\"%2\">&nbsp;&nbsp;&nbsp;Don't display search result.</ul><br>If you don't "
+"need the result of one tab, you can disable it to have a slight search speed "
+"improvement. Disabling both <i>missing</i> and <i>newer tab</i> (with "
+"enabled <i>Size comparison</i> check box) disables the relative path "
+"comparison, which will lead to a significant search speed improvement.</qt>"
+msgstr ""
+"<qt>Activar o desactivar pestaña haciendo click sobre los íconos."
+"<br><br><ul><img source=\"%1\">&nbsp;&nbsp;&nbsp;Mostrar resultados de "
+"búsqueda.</ul><br><ul><img source=\"%2\">&nbsp;&nbsp;&nbsp;No mostrar "
+"resultados de búsqueda.</ul><br>Si tu no quieres el resultado de una "
+"pestaña, puedes desactivarlo para tener una búsqueda con ligera mejora en la "
+"velocidad. Desactivación de pestañas <i>perdidas</i> y <i>nuevas</i>, (con "
+"la casilla <i>Comparación de tamaño<i> activada) deshabilita la comparación "
+"de la ruta relativa , lo que conducirá a una mejora significativa en la "
+"búsqueda de velocidad.</qt>"
+
+#: komparatorwidget.cpp:748 komparatorwidget.cpp:758
+msgid ""
+"<qt>Enter an URL to be searched. You must use an absolute path as <i>/path/"
+"to/directory</i>, <b>not</b> a relative one as <i>../directory</i>.<br>You "
+"can use any KIO-slave protocol, like <i>ftp://</i>, <i>fish://</i> or "
+"<i>media:/</i>."
+msgstr ""
+"<qt>Ingrese una URL para buscar. Debes usar una ruta absoluta como <i>/ruta/"
+"al/directorio</i>, <b>no</b> a una relativa como <i>../directorio</i>."
+"<br>Puedes usar cualquier protocolo KIO-slave, como <i>ftp://</i>, <i>fish://"
+"</i> o <i>media:/</i>."
+
+#: komparatorwidget.cpp:752
+msgid ""
+"This will be the parent URL of the files displayed on the left side.</qt>"
+msgstr ""
+"Esta será la dirección principal de los archivos mostrados en el lado "
+"izquierdo.</qt>"
+
+#: komparatorwidget.cpp:762
+msgid ""
+"This will be the parent URL of the files displayed on the right side.</qt>"
+msgstr ""
+"Esta será la dirección principal de los archivos mostrados en el lado "
+"derecho.</qt>"
+
+#: komparatorwidget.cpp:767
+msgid ""
+"<qt>Here you can specify \"virtual subdirectories\" to the right side's URL. "
+"Virtual subdirectories essentially behave as if these directories were "
+"linked into the right side's URL (parent directory).<br>This might be useful "
+"if you want to backup several directories into a single one.<br><br>You "
+"should not use virtual subdirectories, that have the same name as a "
+"directory, that really exists in your parent directory, neither is it a good "
+"idea to use real subdirectories of the parent directory as virtual "
+"subdirectories.</qt>"
+msgstr ""
+"<qt>Aquí puede especificar \"subdirectorios virtuales\" para la URL de la "
+"derecha. Los subdirectorios virtuales se comportan como si estos directorios "
+"estuvieran vinculados dentro de la dirección URL de la derecha (directorio "
+"padre).<br>Esto puede ser útil si desea realizar copias de seguridad de "
+"varios  directorios dentro de uno solo.<br><br>No debe usar los "
+"subdirectorios virtuales, que tienen el mismo nombre que un directorio, que "
+"existe en su directorio padre, tampoco es una buena idea utilizar "
+"subdirectorios del directorio padre como subdirectorios virtuales.</qt>"
+
+#: komparatorwidget.cpp:778
+msgid ""
+"<qt>Filter the search results, and hide all entries that don't match your "
+"specifications. <font color=blue><b>Blue</b></font> background color of the "
+"filter button and the counter shows, that some entries are hidden.</qt>"
+msgstr ""
+"<qt>Filtrar los resultados de la búsqueda y ocultar todas las entradas que "
+"no coincidan con sus especificaciones. Color de fondo <font "
+"color=blue><b>Azul</b></font> del botón del filtro y lo que el contador "
+"indica que algunas entradas están ocultas.</qt>"
+
+#: komparatorwidget.cpp:790
+msgid ""
+"<qt>Number of items that are currently shown. <font color=blue><b>Blue</b></"
+"font> background color shows, that some entries are hidden.</qt>"
+msgstr ""
+"Números de elementos que se muestran actualmente. Color de fondo <font "
+"color=blue><b>Azul</b></font>, que algunas entradas están ocultas.</qt>"
+
+#: komparatorwidget.cpp:948
+msgid "Move here"
+msgstr "Mover aquí"
+
+#: komparatorwidget.cpp:949
+msgid "Copy here"
+msgstr "Copiar aquí"
+
+#: komparatorwidget.cpp:950 komparatorwidget.cpp:1145
+#: komparatorwidget.cpp:1408 komparatorwidget.cpp:1788
+#: komparatorwidget.cpp:2317 komparatorwidget.cpp:2796
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: komparatorwidget.cpp:1051
+msgid "Selected Files"
+msgstr "Seleccionar Archivos"
+
+#: komparatorwidget.cpp:1054
+msgid "Remove from list"
+msgstr "Quitar de la lista"
+
+#: komparatorwidget.cpp:1057
+msgid "Copy to right side"
+msgstr "Copiar al lado derecho"
+
+#: komparatorwidget.cpp:1058
+msgid "Move to right side"
+msgstr "Mover al lado derecho"
+
+#: komparatorwidget.cpp:1062
+msgid "Copy to left side"
+msgstr "Copiar al lado izquierdo"
+
+#: komparatorwidget.cpp:1063
+msgid "Move to left side"
+msgstr "Mover al lado izquierdo"
+
+#: komparatorwidget.cpp:1067
+msgid "Trash non-reference files"
+msgstr "Mover a la papelera archivos sin referencia"
+
+#: komparatorwidget.cpp:1068
+msgid "Delete non-reference files"
+msgstr "Eliminar archivos sin referencia"
+
+#: komparatorwidget.cpp:1077
+msgid "Compare selected files"
+msgstr "Comparar archivos seleccionados"
+
+#: komparatorwidget.cpp:1082
+msgid "Compare newer files pair"
+msgstr "Comparar archivos pares recientes"
+
+#: komparatorwidget.cpp:1087
+msgid "Open"
+msgstr "Abrir"
+
+#: komparatorwidget.cpp:1088
+msgid "Open Directory"
+msgstr "Abrir directorio"
+
+#: komparatorwidget.cpp:1092
+msgid "Copy"
+msgstr "Copiar"
+
+#: komparatorwidget.cpp:1093 komparatorwidget.cpp:2353
+msgid "Trash"
+msgstr "Papelera"
+
+#: komparatorwidget.cpp:1094 komparatorwidget.cpp:2353
+msgid "Delete"
+msgstr "Eliminar"
+
+#: komparatorwidget.cpp:1099
+msgid "Open With..."
+msgstr "Abrir con..."
+
+#: komparatorwidget.cpp:1103
+msgid "Properties"
+msgstr "Propiedades"
+
+#: komparatorwidget.cpp:1148
+msgid "Searching left url for files..."
+msgstr "Búsqueda url izquierda por archivos..."
+
+#. i18n: file: komparatorwidgetbase.ui:1109
+#. i18n: ectx: property (text), widget (KPushButton, search_KPushButton)
+#: komparatorwidget.cpp:1254 rc.cpp:145
+msgid "Search"
+msgstr "Buscar"
+
+#. i18n: file: komparatorwidgetbase.ui:1539
+#. i18n: ectx: property (text), widget (QRadioButton, duplicatesReference1_RadioButton)
+#: komparatorwidget.cpp:1290 komparatorwidget.cpp:1310 rc.cpp:205
+msgid "Left"
+msgstr "Izquierda"
+
+#. i18n: file: komparatorwidgetbase.ui:1549
+#. i18n: ectx: property (text), widget (QRadioButton, duplicatesReference2_RadioButton)
+#: komparatorwidget.cpp:1296 komparatorwidget.cpp:1315 rc.cpp:208
+msgid "Right"
+msgstr "Derecha"
+
+#: komparatorwidget.cpp:1354
+msgid "Removing 1 file from list..."
+msgstr "Quitando 1 archivo de la lista..."
+
+#: komparatorwidget.cpp:1355
+msgid "Removing %1 files from list..."
+msgstr "Quitando %1 archivos de la lista..."
+
+#: komparatorwidget.cpp:1415
+msgid "Copying 1 file from one side to the other..."
+msgstr "Copiando 1 archivo de un lado al otro..."
+
+#: komparatorwidget.cpp:1416
+msgid "Copying %1 files from one side to the other..."
+msgstr "Copiando %1 archivos de un lado al otro..."
+
+#: komparatorwidget.cpp:1437 komparatorwidget.cpp:1816
+msgid "to"
+msgstr "a"
+
+#: komparatorwidget.cpp:1443
+msgid ""
+"Do you really want to copy the selected file overwriting the existing one?"
+msgstr ""
+"Realmente quiere copiar el archivo seleccionado sobre escribiendo el "
+"existente?"
+
+#: komparatorwidget.cpp:1444
+msgid ""
+"Do you really want to copy the %1 selected files overwriting the existing "
+"ones?"
+msgstr ""
+"Realmente quiere copiar los archivos %1 seleccionados sobre escribiendo los "
+"existentes?"
+
+#: komparatorwidget.cpp:1449
+msgid "Copy files"
+msgstr "Copiar archivos"
+
+#: komparatorwidget.cpp:1450 komparatorwidget.cpp:1828
+msgid "Overwrite"
+msgstr "Sobre escribir"
+
+#: komparatorwidget.cpp:1766 komparatorwidget.cpp:2107
+#: komparatorwidget.cpp:2452 komparatorwidget.cpp:2922
+#: komparatorwidget.cpp:4864 komparatorwidget.cpp:4935
+msgid "Displaying result."
+msgstr "Mostrar reslultados."
+
+#: komparatorwidget.cpp:1766
+msgid "Copying files finished."
+msgstr "Copia de archivos finalizada."
+
+#: komparatorwidget.cpp:1773 komparatorwidget.cpp:2114
+#: komparatorwidget.cpp:2462 komparatorwidget.cpp:2929
+#: komparatorwidget.cpp:4867 komparatorwidget.cpp:4942
+msgid "Clear"
+msgstr "Limpiar"
+
+#: komparatorwidget.cpp:1795
+msgid "Moving 1 file from one side to the other..."
+msgstr "Moviendo 1 archivo de un lado a otro..."
+
+#: komparatorwidget.cpp:1796
+msgid "Moving %1 files from one side to the other..."
+msgstr "Moviendo %1 archivos de un lado al otro..."
+
+#: komparatorwidget.cpp:1821
+msgid ""
+"Do you really want to move the selected file overwriting the existing one?"
+msgstr ""
+"Realmente quiere mover el archivo seleccionado sobre escribiendo el "
+"existente?"
+
+#: komparatorwidget.cpp:1822
+msgid ""
+"Do you really want to move the %1 selected files overwriting the existing "
+"ones?"
+msgstr ""
+"Realmente quiere mover los archivos seleccionados sobre escribiendo los "
+"existentes?"
+
+#: komparatorwidget.cpp:1827
+msgid "Move files"
+msgstr "Mover archivos"
+
+#: komparatorwidget.cpp:2107
+msgid "Moving files finished."
+msgstr "Archivos movidos."
+
+#: komparatorwidget.cpp:2322
+msgid "Trashing 1 file..."
+msgstr "Moviendo 1 archivo a la papelera..."
+
+#: komparatorwidget.cpp:2322
+msgid "Trashing %1 files..."
+msgstr "Moviendo %1 archivos a la papelera..."
+
+#: komparatorwidget.cpp:2323
+msgid "Deleting 1 file..."
+msgstr "Eliminando 1 archivo..."
+
+#: komparatorwidget.cpp:2323
+msgid "Deleting %1 files..."
+msgstr "Eliminando %1 archivos..."
+
+#: komparatorwidget.cpp:2341
+msgid "Do you really want to throw the selected file away?"
+msgstr "Realmente quiere tirar el archivo seleccionado?"
+
+#: komparatorwidget.cpp:2342
+msgid "Do you really want to throw the %1 selected files away?"
+msgstr "Realmente quiere tirar los archivos %1 seleccionados?"
+
+#: komparatorwidget.cpp:2344
+msgid "Do you really want to delete the selected file?"
+msgstr "Realmente quiere eliminar el archivo seleccionado?"
+
+#: komparatorwidget.cpp:2345
+msgid "Do you really want to delete the %1 selected files?"
+msgstr "Realmente quiere eliminar los archivos %1 seleccionados?"
+
+#: komparatorwidget.cpp:2351
+msgid "Trash files"
+msgstr "Moviendo archivos a la papelera"
+
+#: komparatorwidget.cpp:2351
+msgid "Delete files"
+msgstr "Eliminando archivos"
+
+#: komparatorwidget.cpp:2454
+msgid "Trashing files finished."
+msgstr "Archivos movidos a la papelera."
+
+#: komparatorwidget.cpp:2455
+msgid "Deleting files finished."
+msgstr "Archivos eliminados."
+
+#: komparatorwidget.cpp:2780
+msgid ""
+"You renamed a file. Komparator needs to re-start the search on the whole "
+"tree to display correct results. If you don't want that, keep in mind that "
+"all search results concerning this file are invalid."
+msgstr ""
+"Ha renombrado un archivo. Komparator necesita que reinicie el buscador en "
+"todo el árbol para mostrar resultados correctos. Si no lo quiere, mantenga "
+"en cuenta que todos los resultados de búsqueda en cuanto a este archivo son "
+"inválidos."
+
+#: komparatorwidget.cpp:2782 komparatorwidget.cpp:3070
+#: komparatorwidget.cpp:3271
+msgid "Re-start search"
+msgstr "Reiniciar búsqueda"
+
+#: komparatorwidget.cpp:2782
+msgid "Re-start"
+msgstr "Reiniciar"
+
+#: komparatorwidget.cpp:2803
+msgid "Getting file properties of 1 file..."
+msgstr "Obteniendo propiedades de 1 archivo..."
+
+#: komparatorwidget.cpp:2804
+msgid "Getting file properties of %1 files..."
+msgstr "Obteniendo propiedades de %1 archivos..."
+
+#: komparatorwidget.cpp:2922
+msgid "Getting file properties finished."
+msgstr "Propiedades de archivo obtenidas."
+
+#: komparatorwidget.cpp:3068 komparatorwidget.cpp:3269
+msgid ""
+"You modified a file during comparison. You need to restart the search to "
+"make these changes take effect."
+msgstr ""
+"Ha modificado un archivo durante la comparación. Necesita reiniciar la "
+"búsqueda para que los cambios surjan efectos."
+
+#: komparatorwidget.cpp:3403
+msgid "Do you really want to remove the preset \"%1\"?"
+msgstr "Realmente quiere quitar la preselección \"%1\"?"
+
+#: komparatorwidget.cpp:3404
+msgid "Remove preset"
+msgstr "Quitar preselección"
+
+#: komparatorwidget.cpp:3405
+msgid "Remove"
+msgstr "Quitar"
+
+#: komparatorwidget.cpp:3944
+msgid "Komparator"
+msgstr "Komparator"
+
+#: komparatorwidget.cpp:4414
+msgid ""
+"Not recursing into symlinked directory %1 because it is a link to its parent "
+"directory %2."
+msgstr ""
+"Sin recursividad en el directorio de enlace simbólico %1, ya que es un "
+"enlace hacia su padre"
+
+#: komparatorwidget.cpp:4415
+msgid "Recursive links detected"
+msgstr "Enlaces recursivos detectados"
+
+#: komparatorwidget.cpp:4450
+msgid "Searching right url for files..."
+msgstr "Buscando url derecha por archivos..."
+
+#: komparatorwidget.cpp:4525 komparatorwidget.cpp:4552
+#: komparatorwidget.cpp:4616
+msgid "Please specify an absolute path in the left URL box."
+msgstr ""
+"Por favor especifique una ruta absoluta en la caja URL de la izquierda."
+
+#: komparatorwidget.cpp:4526 komparatorwidget.cpp:4559
+#: komparatorwidget.cpp:4623
+msgid "Please specify an absolute path in the right URL box."
+msgstr "Por favor especifíque una ruta absoluta en la caja URL de la derecha."
+
+#: komparatorwidget.cpp:4735
+msgid "Unable to search within a period which is less than a minute."
+msgstr "Imposible buscar con un período menor a un minuto."
+
+#: komparatorwidget.cpp:4747
+msgid "The date is not valid."
+msgstr "La fecha es no es válida."
+
+#: komparatorwidget.cpp:4749
+msgid "Invalid date range."
+msgstr "Intervalo de fechas inválido."
+
+#: komparatorwidget.cpp:4751
+msgid "Unable to search dates in the future."
+msgstr "Imposible buscar fechas futuras."
+
+#: komparatorwidget.cpp:4854
+msgid "1 file was unreadable, and will not be considered any futher."
+msgstr "1 archivo no se pudo leer y no sera considerado de ahora en adelante."
+
+#: komparatorwidget.cpp:4855
+msgid "%1 files were unreadable, and will not be considered any futher."
+msgstr ""
+"%1 archivos no se pudieron leer y no sera considerado de ahora en adelante."
+
+#: komparatorwidget.cpp:4856
+msgid "Change the owner and/or permissions to fix that problem."
+msgstr "Cambie el dueño y/o los permisos para solucionar el problema."
+
+#: komparatorwidget.cpp:4864
+msgid "Search and comparison finished."
+msgstr "Búsqueda y comparación completada."
+
+#: komparatorwidget.cpp:4935
+msgid "Searching for empty directories finished."
+msgstr "Finalizo la búsqueda por archivos vacíos."
+
+#: komparedialog.cpp:61
+msgid "Compare with KDiff3"
+msgstr "Comparar con KDiff3"
+
+#: komparedialog.cpp:62 komparedialog.cpp:63
+msgid "Compare the two text files with KDiff3"
+msgstr "Comparar los dos archivos de texto con KDiff3"
+
+#: komparedialog.cpp:115 komparedialog.cpp:116
+msgid "Copy the file on the left to the right side"
+msgstr "Copiar el archivo de la izquierda en el lado derecho"
+
+#: komparedialog.cpp:125 komparedialog.cpp:126
+msgid "Move the file on the left to the right side"
+msgstr "Mover el archivo de la izquierda en el lado derecho"
+
+#: komparedialog.cpp:135 komparedialog.cpp:136
+msgid "Trash the file on the left"
+msgstr "Mover a la papelera el archivo de la izquierda"
+
+#: komparedialog.cpp:145 komparedialog.cpp:146
+msgid "Delete the file on the left"
+msgstr "Eliminar el archivo de la izquierda"
+
+#: komparedialog.cpp:158 komparedialog.cpp:159
+msgid "Copy the file on the right to the left side"
+msgstr "Copiar el archivo de la derecha en el lado izquierdo"
+
+#: komparedialog.cpp:168 komparedialog.cpp:169
+msgid "Move the file on the right to the left side"
+msgstr "Mover el archivo de la derecha en el lado izquierdo"
+
+#: komparedialog.cpp:178 komparedialog.cpp:179
+msgid "Trash the file on the right"
+msgstr "Mover a la papelera el archivo en la derecha"
+
+#: komparedialog.cpp:188 komparedialog.cpp:189
+msgid "Delete the file on the right"
+msgstr "Eliminar el archivo de la derecha"
+
+#: komparedialog.cpp:256
+msgid "Size:"
+msgstr "Tamaño:"
+
+#: komparedialog.cpp:257
+msgid "Modified:"
+msgstr "Modificado:"
+
+#: komparedialog.cpp:258
+msgid "Accessed:"
+msgstr "Último acceso:"
+
+#: komparedialog.cpp:261
+msgid "Permissions:"
+msgstr "Permisos:"
+
+#: komparedialog.cpp:299
+msgid "Points to:"
+msgstr "Puntos a:"
+
+#: komparedialog.cpp:300
+msgid "Type:"
+msgstr "Tipo:"
+
+#: komparedialog.cpp:301
+msgid "Contents:"
+msgstr "Contenidos:"
+
+#: komparedialog.cpp:302
+msgid "MD5 checksum:"
+msgstr "Comprobación MD5:"
+
+#: komparedialog.cpp:326 komparedialog.cpp:335
+msgid "Calculate"
+msgstr "Calcular"
+
+#: kquery.cpp:578
+msgctxt "@title:window"
+msgid "Error while using locate"
+msgstr "Error usando \"locate\""
+
+#: main.cpp:31
+msgid ""
+"A KDE4 Duplicate Files Find\n"
+"And Directory Compare Program."
+msgstr ""
+"Un programa KDE4 para buscar archivos duplicados\n"
+"y comparar directorios."
+
+#: main.cpp:37
+msgid "komparator4"
+msgstr "komparator4"
+
+#: main.cpp:38
+msgid "(C) 2005-2010 Georg Hennig"
+msgstr "(C) 2005-2010 Georg Hennig"
+
+#: main.cpp:39
+msgid "Georg Hennig"
+msgstr "Georg Hennig"
+
+#: main.cpp:43
+msgid "Start minimized to system tray (if active)"
+msgstr "Iniciar minimizado a la bandeja del sistema (si está activa)"
+
+#: main.cpp:44
+msgid "First URL to search"
+msgstr "Primer URL a buscar"
+
+#: main.cpp:45
+msgid "Second URL to search"
+msgstr "Segunda URL a buscar"
+
+#. i18n: file: komparatorwidgetbase.ui:14
+#. i18n: ectx: property (windowTitle), widget (QWidget, komparatorwidgetbase)
+#: rc.cpp:3
+msgid "komparatorwidgetbase"
+msgstr "komparatorwidgetbase"
+
+#. i18n: file: komparatorwidgetbase.ui:38
+#. i18n: ectx: attribute (title), widget (QWidget, tab1)
+#: rc.cpp:6
+msgid "Basic Search Options"
+msgstr "Opciones de búsqueda básicas"
+
+#. i18n: file: komparatorwidgetbase.ui:50
+#. i18n: ectx: property (title), widget (QGroupBox, searchOptions_GroupBox)
+#: rc.cpp:9
+msgid "Search Options"
+msgstr "Opciones de búsqueda"
+
+#. i18n: file: komparatorwidgetbase.ui:62
+#. i18n: ectx: property (text), widget (QCheckBox, includeSubdirectories_CheckBox)
+#: rc.cpp:12
+msgid "Include subdirectories"
+msgstr "Incluir subdirectorios"
+
+#. i18n: file: komparatorwidgetbase.ui:81
+#. i18n: ectx: property (text), widget (QCheckBox, includeHiddenItems_CheckBox)
+#: rc.cpp:15
+msgid "Include hidden items"
+msgstr "Incluir elementos ocultos"
+
+#. i18n: file: komparatorwidgetbase.ui:103
+#. i18n: ectx: property (text), widget (QCheckBox, useFilesIndex_CheckBox)
+#: rc.cpp:18
+msgid "Use file index"
+msgstr "Utilizar la indexación de archivos"
+
+#. i18n: file: komparatorwidgetbase.ui:119
+#. i18n: ectx: property (text), widget (QCheckBox, caseSensitiveSearch_CheckBox)
+#: rc.cpp:21
+msgid "Case sensitive search"
+msgstr "Búsqueda con distinción entre mayúsculas y minúsculas"
+
+#. i18n: file: komparatorwidgetbase.ui:138
+#. i18n: ectx: property (text), widget (QCheckBox, findEmptyDirectories_CheckBox)
+#: rc.cpp:24
+msgid "Find empty directories"
+msgstr "Encontrar directorios vacíos"
+
+#. i18n: file: komparatorwidgetbase.ui:151
+#. i18n: ectx: property (text), widget (QCheckBox, followSoftLinks_CheckBox)
+#: rc.cpp:27
+msgid "Follow soft links"
+msgstr "Seguir enlaces blando simbólicos"
+
+#. i18n: file: komparatorwidgetbase.ui:167
+#. i18n: ectx: property (title), widget (QGroupBox, duplicateOptions_GroupBox)
+#: rc.cpp:30
+msgid "Duplicate Files Search Options"
+msgstr "Opciónes de búsqueda de archivos duplicados"
+
+#. i18n: file: komparatorwidgetbase.ui:179
+#. i18n: ectx: property (text), widget (QCheckBox, ignoreEmptyFiles_CheckBox)
+#: rc.cpp:33
+msgid "Ignore empty files"
+msgstr "Ignorar archivos vacíos"
+
+#. i18n: file: komparatorwidgetbase.ui:198
+#. i18n: ectx: property (text), widget (QCheckBox, size_CheckBox)
+#: rc.cpp:36
+msgid "Size comparison"
+msgstr "Comparación de tamaño"
+
+#. i18n: file: komparatorwidgetbase.ui:214
+#. i18n: ectx: property (text), widget (QCheckBox, calculateChecksum_CheckBox)
+#: rc.cpp:39
+msgid "Calculate MD5 checksum"
+msgstr "Calcular comprobación MD5"
+
+#. i18n: file: komparatorwidgetbase.ui:230
+#. i18n: ectx: property (text), widget (QCheckBox, binaryComparison_CheckBox)
+#: rc.cpp:42
+msgid "Binary comparison"
+msgstr "Comparación binaria"
+
+#. i18n: file: komparatorwidgetbase.ui:255
+#. i18n: ectx: property (text), widget (QLabel, filesSmaller_TextLabel)
+#: rc.cpp:45
+msgid "for files smaller"
+msgstr "para archivos pequeños"
+
+#. i18n: file: komparatorwidgetbase.ui:302
+#. i18n: ectx: property (text), widget (QCheckBox, duplicatesOnly_CheckBox)
+#: rc.cpp:51
+msgid "Duplicates in right URL only"
+msgstr "Duplicados solamente en la URL derecha"
+
+#. i18n: file: komparatorwidgetbase.ui:313
+#. i18n: ectx: attribute (title), widget (QWidget, tab2)
+#: rc.cpp:54
+msgid "Extended Search Options"
+msgstr "Extender opciónes de búsqueda"
+
+#. i18n: file: komparatorwidgetbase.ui:336
+#. i18n: ectx: property (text), widget (QLabel, regex1_TextLabel)
+#: rc.cpp:57
+msgid "File name contains"
+msgstr "Incluir nombre archivo"
+
+#. i18n: file: komparatorwidgetbase.ui:346
+#. i18n: ectx: property (text), widget (KLineEdit, regexContains_KLineEdit)
+#: rc.cpp:60
+msgid "*"
+msgstr "*"
+
+#. i18n: file: komparatorwidgetbase.ui:356
+#. i18n: ectx: property (text), widget (QLabel, regex2_TextLabel)
+#: rc.cpp:63
+msgid "and not"
+msgstr "y no"
+
+#. i18n: file: komparatorwidgetbase.ui:380
+#. i18n: ectx: property (text), widget (QLabel, size_TextLabel)
+#. i18n: file: komparatorwidgetbase.ui:1335
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1417
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1717
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2001
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2080
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2364
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:66 rc.cpp:163 rc.cpp:184 rc.cpp:232 rc.cpp:289 rc.cpp:313 rc.cpp:370
+msgid "Size"
+msgstr "Tamaño"
+
+#. i18n: file: komparatorwidgetbase.ui:466
+#. i18n: ectx: property (text), widget (QRadioButton, modifiedNoRestriction_RadioButton)
+#: rc.cpp:72
+msgid "any"
+msgstr "cada vez"
+
+#. i18n: file: komparatorwidgetbase.ui:487
+#. i18n: ectx: property (text), widget (QRadioButton, modifiedBetween_RadioButton)
+#: rc.cpp:75
+msgid "between"
+msgstr "entre"
+
+#. i18n: file: komparatorwidgetbase.ui:599
+#. i18n: ectx: property (text), widget (QRadioButton, modifiedLastTime_RadioButton)
+#: rc.cpp:81
+msgid "during the previous"
+msgstr "durante el anterior"
+
+#. i18n: file: komparatorwidgetbase.ui:673
+#. i18n: ectx: attribute (title), widget (QWidget, tab3)
+#: rc.cpp:84
+msgid "Settings"
+msgstr "Configuraciónes"
+
+#. i18n: file: komparatorwidgetbase.ui:679
+#. i18n: ectx: property (title), widget (QGroupBox, waring_GroupBox)
+#: rc.cpp:87
+msgid "Show warning"
+msgstr "Mostrar advertencia"
+
+#. i18n: file: komparatorwidgetbase.ui:691
+#. i18n: ectx: property (text), widget (QCheckBox, warningTrash_CheckBox)
+#: rc.cpp:90
+msgid "Trashing files"
+msgstr "Moviendo archivos a la papelera"
+
+#. i18n: file: komparatorwidgetbase.ui:707
+#. i18n: ectx: property (text), widget (QCheckBox, warningDelete_CheckBox)
+#: rc.cpp:93
+msgid "Deleting files"
+msgstr "Eliminando archivos"
+
+#. i18n: file: komparatorwidgetbase.ui:723
+#. i18n: ectx: property (text), widget (QCheckBox, warningOverwriteCopy_CheckBox)
+#: rc.cpp:96
+msgid "Overwriting files (copy)"
+msgstr "Sobre escribiendo archivos (copiar)"
+
+#. i18n: file: komparatorwidgetbase.ui:739
+#. i18n: ectx: property (text), widget (QCheckBox, warningOverwriteMove_CheckBox)
+#: rc.cpp:99
+msgid "Overwriting files (move)"
+msgstr "Sobre escribiendo archivos (mover)"
+
+#. i18n: file: komparatorwidgetbase.ui:755
+#. i18n: ectx: property (text), widget (QCheckBox, warningReload_CheckBox)
+#: rc.cpp:102
+msgid "Reloading search result"
+msgstr "Actualizando resultados de búsqueda"
+
+#. i18n: file: komparatorwidgetbase.ui:771
+#. i18n: ectx: property (text), widget (QCheckBox, warningRemovePreset_CheckBox)
+#: rc.cpp:105
+msgid "Removing preset"
+msgstr "Quitando preselección"
+
+#. i18n: file: komparatorwidgetbase.ui:805
+#. i18n: ectx: property (text), widget (QCheckBox, systray_CheckBox)
+#: rc.cpp:108
+msgid "System tray icon"
+msgstr "Icono de la bandeja del sistema"
+
+#. i18n: file: komparatorwidgetbase.ui:819
+#. i18n: ectx: property (text), widget (QCheckBox, notification_CheckBox)
+#: rc.cpp:111
+msgid ""
+"Show notification\n"
+"when comparation is ready"
+msgstr ""
+"Mostrar notificaciónes\n"
+"Cuando la comparación este lista"
+
+#. i18n: file: komparatorwidgetbase.ui:835
+#. i18n: ectx: property (text), widget (QCheckBox, textColor_CheckBox)
+#: rc.cpp:115
+msgid "Komparator text color theme"
+msgstr "Tema de color para el texto en Komparator"
+
+#. i18n: file: komparatorwidgetbase.ui:882
+#. i18n: ectx: property (title), widget (QGroupBox, preset_GroupBox)
+#: rc.cpp:118
+msgid "Preset"
+msgstr "Preselección"
+
+#. i18n: file: komparatorwidgetbase.ui:909
+#. i18n: ectx: property (toolTip), widget (KPushButton, removePreset_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:912
+#. i18n: ectx: property (whatsThis), widget (KPushButton, removePreset_KPushButton)
+#: rc.cpp:121 rc.cpp:124
+msgid "Remove current preset"
+msgstr "Quitar preselección actual"
+
+#. i18n: file: komparatorwidgetbase.ui:956
+#. i18n: ectx: property (toolTip), widget (KPushButton, addPreset_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:959
+#. i18n: ectx: property (whatsThis), widget (KPushButton, addPreset_KPushButton)
+#: rc.cpp:127 rc.cpp:130
+msgid "Create a new preset with current settings"
+msgstr "Crear una nueva preselección con las configuraciónes actuales"
+
+#. i18n: file: komparatorwidgetbase.ui:1003
+#. i18n: ectx: property (toolTip), widget (KPushButton, updatePreset_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1006
+#. i18n: ectx: property (whatsThis), widget (KPushButton, updatePreset_KPushButton)
+#: rc.cpp:133 rc.cpp:136
+msgid "Save current settings to current preset"
+msgstr "Guardar configuraciónes actuales a la preselección actual"
+
+#. i18n: file: komparatorwidgetbase.ui:1103
+#. i18n: ectx: property (toolTip), widget (KPushButton, search_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1106
+#. i18n: ectx: property (whatsThis), widget (KPushButton, search_KPushButton)
+#: rc.cpp:139 rc.cpp:142
+msgid "Start search / Cancel current operation / Clear results"
+msgstr "Iniciar búsqueda / Cancelar operación actual / Limpiar resultados"
+
+#. i18n: file: komparatorwidgetbase.ui:1278
+#. i18n: ectx: attribute (title), widget (QWidget, duplicateFiles_tab)
+#: rc.cpp:154
+msgid "Duplicate files"
+msgstr "Archivos duplicados"
+
+#. i18n: file: komparatorwidgetbase.ui:1325
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1412
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1712
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1996
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2075
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2359
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:157 rc.cpp:181 rc.cpp:229 rc.cpp:286 rc.cpp:310 rc.cpp:367
+msgid "Directory"
+msgstr "Directorio"
+
+#. i18n: file: komparatorwidgetbase.ui:1330
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1407
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1707
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1991
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2070
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2354
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:160 rc.cpp:178 rc.cpp:226 rc.cpp:283 rc.cpp:307 rc.cpp:364
+msgid "Name"
+msgstr "Nombre"
+
+#. i18n: file: komparatorwidgetbase.ui:1340
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1422
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1722
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2006
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2085
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2369
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:166 rc.cpp:187 rc.cpp:235 rc.cpp:292 rc.cpp:316 rc.cpp:373
+msgid "Modified"
+msgstr "Modificar"
+
+#. i18n: file: komparatorwidgetbase.ui:1345
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1427
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1727
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2011
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2090
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2374
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:169 rc.cpp:190 rc.cpp:238 rc.cpp:295 rc.cpp:319 rc.cpp:376
+msgid "Permissions"
+msgstr "Permisos"
+
+#. i18n: file: komparatorwidgetbase.ui:1350
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1432
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1732
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2016
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2095
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2379
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:172 rc.cpp:193 rc.cpp:241 rc.cpp:298 rc.cpp:322 rc.cpp:379
+msgid "Owner"
+msgstr "Dueño"
+
+#. i18n: file: komparatorwidgetbase.ui:1355
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1437
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:1737
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2021
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, missing2_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2100
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer1_KListView)
+#. i18n: file: komparatorwidgetbase.ui:2384
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, newer2_KListView)
+#: rc.cpp:175 rc.cpp:196 rc.cpp:244 rc.cpp:301 rc.cpp:325 rc.cpp:382
+msgid "Group"
+msgstr "Grupo"
+
+#. i18n: file: komparatorwidgetbase.ui:1442
+#. i18n: ectx: property (text), widget (KomparatorTreeWidget, duplicates2_KListView)
+#: rc.cpp:199
+msgid "Reference"
+msgstr "Referencia"
+
+#. i18n: file: komparatorwidgetbase.ui:1530
+#. i18n: ectx: property (title), widget (QGroupBox, duplicatesReference_ButtonGroup)
+#: rc.cpp:202
+msgid "Reference directory"
+msgstr "Directorio de referencia"
+
+#. i18n: file: komparatorwidgetbase.ui:1595
+#. i18n: ectx: property (toolTip), widget (KPushButton, duplicatesTrash_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1598
+#. i18n: ectx: property (whatsThis), widget (KPushButton, duplicatesTrash_KPushButton)
+#: rc.cpp:211 rc.cpp:214
+msgid "Trash the files selected in the list view on the left"
+msgstr ""
+"Mover a la papelera los archivos seleccionados en la lista de la izquierda"
+
+#. i18n: file: komparatorwidgetbase.ui:1642
+#. i18n: ectx: property (toolTip), widget (KPushButton, duplicatesDelete_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1645
+#. i18n: ectx: property (whatsThis), widget (KPushButton, duplicatesDelete_KPushButton)
+#: rc.cpp:217 rc.cpp:220
+msgid "Delete the files selected in the list view on the left"
+msgstr "Eliminar los archivos seleccionados en la lista de la izquierda"
+
+#. i18n: file: komparatorwidgetbase.ui:1664
+#. i18n: ectx: attribute (title), widget (QWidget, missingFiles_tab)
+#: rc.cpp:223
+msgid "Missing files"
+msgstr "Archivos perdidos"
+
+#. i18n: file: komparatorwidgetbase.ui:1839
+#. i18n: ectx: property (toolTip), widget (KPushButton, copyMissing1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1842
+#. i18n: ectx: property (whatsThis), widget (KPushButton, copyMissing1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2202
+#. i18n: ectx: property (toolTip), widget (KPushButton, copyNewer1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2205
+#. i18n: ectx: property (whatsThis), widget (KPushButton, copyNewer1To2_KPushButton)
+#: rc.cpp:247 rc.cpp:250 rc.cpp:328 rc.cpp:331
+msgid "Copy the selected items from the left list view to the right side"
+msgstr ""
+"Copiar los elementos seleccionados de la lista izquierda al lado derecho"
+
+#. i18n: file: komparatorwidgetbase.ui:1852
+#. i18n: ectx: property (toolTip), widget (KPushButton, moveMissing1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1855
+#. i18n: ectx: property (whatsThis), widget (KPushButton, moveMissing1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2215
+#. i18n: ectx: property (toolTip), widget (KPushButton, moveNewer1To2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2218
+#. i18n: ectx: property (whatsThis), widget (KPushButton, moveNewer1To2_KPushButton)
+#: rc.cpp:253 rc.cpp:256 rc.cpp:334 rc.cpp:337
+msgid "Move the selected items from the left list view to the right side"
+msgstr ""
+"Mover los elementos seleccionados de la lista izquierda al lado derecho"
+
+#. i18n: file: komparatorwidgetbase.ui:1865
+#. i18n: ectx: property (toolTip), widget (KPushButton, removeMissing1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1868
+#. i18n: ectx: property (whatsThis), widget (KPushButton, removeMissing1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2228
+#. i18n: ectx: property (toolTip), widget (KPushButton, removeNewer1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2231
+#. i18n: ectx: property (whatsThis), widget (KPushButton, removeNewer1_KPushButton)
+#: rc.cpp:259 rc.cpp:262 rc.cpp:340 rc.cpp:343
+msgid "Remove the selected items from the left list view"
+msgstr "Quitar los elementos seleccionados de la lista izquierda"
+
+#. i18n: file: komparatorwidgetbase.ui:1900
+#. i18n: ectx: property (toolTip), widget (KPushButton, copyMissing2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1903
+#. i18n: ectx: property (whatsThis), widget (KPushButton, copyMissing2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2263
+#. i18n: ectx: property (toolTip), widget (KPushButton, copyNewer2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2266
+#. i18n: ectx: property (whatsThis), widget (KPushButton, copyNewer2To1_KPushButton)
+#: rc.cpp:265 rc.cpp:268 rc.cpp:346 rc.cpp:349
+msgid "Copy the selected items from the right list view to the left side"
+msgstr ""
+"Copiar los elementos seleccionados de la lista derecha al lado izquierdo"
+
+#. i18n: file: komparatorwidgetbase.ui:1913
+#. i18n: ectx: property (toolTip), widget (KPushButton, moveMissing2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1916
+#. i18n: ectx: property (whatsThis), widget (KPushButton, moveMissing2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2276
+#. i18n: ectx: property (toolTip), widget (KPushButton, moveNewer2To1_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2279
+#. i18n: ectx: property (whatsThis), widget (KPushButton, moveNewer2To1_KPushButton)
+#: rc.cpp:271 rc.cpp:274 rc.cpp:352 rc.cpp:355
+msgid "Move the selected items from the right list view to the left side"
+msgstr ""
+"Mover los elementos seleccionados de la lista derecha al lado izquierdo"
+
+#. i18n: file: komparatorwidgetbase.ui:1926
+#. i18n: ectx: property (toolTip), widget (KPushButton, removeMissing2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:1929
+#. i18n: ectx: property (whatsThis), widget (KPushButton, removeMissing2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2289
+#. i18n: ectx: property (toolTip), widget (KPushButton, removeNewer2_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2292
+#. i18n: ectx: property (whatsThis), widget (KPushButton, removeNewer2_KPushButton)
+#: rc.cpp:277 rc.cpp:280 rc.cpp:358 rc.cpp:361
+msgid "Remove the selected items from the right list view"
+msgstr "Quitar los elementos seleccionados de la lista derecha"
+
+#. i18n: file: komparatorwidgetbase.ui:2030
+#. i18n: ectx: attribute (title), widget (QWidget, newerFiles_tab)
+#: rc.cpp:304
+msgid "Newer files"
+msgstr "Archivos recientes"
+
+#. i18n: file: komparatorwidgetbase.ui:2547
+#. i18n: ectx: property (toolTip), widget (KPushButton, about_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2550
+#. i18n: ectx: property (whatsThis), widget (KPushButton, about_KPushButton)
+#: rc.cpp:388 rc.cpp:391
+msgid "About Komparator"
+msgstr "Acerca de Komparator"
+
+#. i18n: file: komparatorwidgetbase.ui:2553
+#. i18n: ectx: property (text), widget (KPushButton, about_KPushButton)
+#: rc.cpp:394
+msgid "About"
+msgstr "Acerca"
+
+#. i18n: file: komparatorwidgetbase.ui:2572
+#. i18n: ectx: property (toolTip), widget (KPushButton, whatsThis_KPushButton)
+#: rc.cpp:397
+msgid "Switch to \"What's this\" cursor"
+msgstr "Cambiar cursor a \"Qué es esto\""
+
+#. i18n: file: komparatorwidgetbase.ui:2575
+#. i18n: ectx: property (whatsThis), widget (KPushButton, whatsThis_KPushButton)
+#: rc.cpp:400
+msgid ""
+"Switch to \"What's this\" cursor. Click on an item that you want some "
+"information about."
+msgstr ""
+"Cambiar cursor a \"Qué es esto\". Haga click en un elemento del que desees "
+"tener información."
+
+#. i18n: file: komparatorwidgetbase.ui:2578
+#. i18n: ectx: property (text), widget (KPushButton, whatsThis_KPushButton)
+#: rc.cpp:403
+msgid "What's this"
+msgstr "Qué es esto"
+
+#. i18n: file: komparatorwidgetbase.ui:2597
+#. i18n: ectx: property (toolTip), widget (KPushButton, help_KPushButton)
+#. i18n: file: komparatorwidgetbase.ui:2600
+#. i18n: ectx: property (whatsThis), widget (KPushButton, help_KPushButton)
+#: rc.cpp:406 rc.cpp:409
+msgid "Show Komparator help"
+msgstr "Mostrar la ayuda de Komparator"
+
+#. i18n: file: komparatorwidgetbase.ui:2603
+#. i18n: ectx: property (text), widget (KPushButton, help_KPushButton)
+#: rc.cpp:412
+msgid "Help"
+msgstr "Ayuda"
+
+#: rc.cpp:413
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Lucio Martínez"
+
+#: rc.cpp:414
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "lucio.martinez@live.com"

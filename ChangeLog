@@ -1,0 +1,57 @@
+1.0
+===
+* Potential bug leading to random crashes fixed (thanks to William Pfeffer)
+
+0.9
+===
+* Fixed copy to clipboard
+* Newest kdatecombo.[h][cpp]
+* Potential bugs leading to random crashes fixed
+
+0.8
+===
+* Spanish translation (thanks to Lucio Martínez)
+* Updated to newest kfind
+* Bug excluding randomly large files from lists fixed
+
+0.7
+===
+* Czech translation (thanks to Pavel Fric)
+* small updates of the search engine to more recent KDE version
+* bug (deleting custom preset sometimes impossible) fixed
+
+0.6
+===
+* run KIO commands from GUI thread as KIO is not thread-save (fix random crashes)
+* workaround for random crashes when deleting files
+
+0.5
+===
+* preserve modification time stamp on get/put kioslave protocols
+
+0.4
+===
+* files aren't executed on selection (single click setting)
+* "--minimized" command line option
+* KDE 4.5 compatibility
+
+0.3
+===
+* resize columns in list view enabled
+* updated documentation screenshots
+* fixed sorting by size and time stamp
+* accelerated empty directory search
+
+0.2
+===
+* fixed performance issue for large number of files
+
+0.1b
+====
+* fixed window close problem
+* new error list dialog (only open one error dialog at a time)
+* fixed md5 checksume problem
+
+0.1
+===
+ * initial release

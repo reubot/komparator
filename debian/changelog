@@ -1,0 +1,119 @@
+komparator (4:1.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Update Vcs-Browser field.
+  * Drop the menu file, as komparator already provides a .desktop file.
+  * Use the kde dh addon, so e.g. the docbook is not compressed.
+  * Do not install the upstream TODO file as documentation, it is not useful
+    for users.
+  * Bump Standards-Version to 3.9.8, no changes required.
+  * Remove the xdg-open shebang from the .desktop file; patch
+    desktop_header.diff.
+  * Link in as-needed mode.
+  * Set the cmake minimum version required and policies; cmake-policy.diff.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 27 Jun 2016 07:44:06 +0200
+
+komparator (4:1.0-2) unstable; urgency=low
+
+  * Upload to unstable
+  * Update to Standards 3.9.4 - no changes
+  * Fix vcs-field-not-canonical - updated
+
+ -- Mark Purcell <msp@debian.org>  Sun, 12 May 2013 09:11:16 +1000
+
+komparator (4:1.0-1) experimental; urgency=low
+
+  * New upstream release 
+
+ -- Mark Purcell <msp@debian.org>  Wed, 17 Apr 2013 21:40:19 +1000
+
+komparator (4:0.9-1) experimental; urgency=low
+
+  * New upstream release
+  * Added Depends: libkonq5-dev
+
+ -- Mark Purcell <msp@debian.org>  Sun, 31 Mar 2013 21:09:21 +1100
+
+komparator (4:0.8-1) experimental; urgency=low
+
+  * New upstream release
+  * debian/compat -> 9
+  * cleanup debian/rules
+
+ -- Mark Purcell <msp@debian.org>  Mon, 05 Nov 2012 22:10:45 +1100
+
+komparator (4:0.7-1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Mark Purcell <msp@debian.org>  Sat, 31 Mar 2012 22:56:49 +1100
+
+komparator (4:0.6-1) unstable; urgency=low
+
+  * New upstream release 
+    - Fixes "FTBFS: index.docbook:1061: element book: validity error : No
+    declaration for element book" (Closes: #640956)
+    - Fixes "FTBFS: No declaration for element" (Closes: #642719)
+  * Add debian/watch for kde-apps
+
+ -- Mark Purcell <msp@debian.org>  Sun, 13 Nov 2011 13:12:00 +1100
+
+komparator (1:0.3-1) unstable; urgency=low
+
+  * New upstream release - KDE 4 port (Closes: #555056, #586829)
+    - add epoch to version number
+  * Switch to dpkg-source 3.0 (quilt) format
+  * Update debian/control:
+    - update build dependencies for KDE 4 port
+    - bump Standards-Version to 3.8.4
+    - update Homepage
+  * Rewrite debian/copyright from scratch.
+  * Update debian/rules: switch to dh usage.
+
+ -- Fathi Boudra <fabo@debian.org>  Wed, 23 Jun 2010 09:50:13 +0300
+
+komparator (0.9-1) unstable; urgency=low
+
+  * New upstream release
+  * Refresh patches
+  * Bump Standards-Version to 3.7.3
+  * Use Homepage, Vcs-Browser and Vcs-Svn fields
+  * Remove GFDL embedded copy since it can be found in common-licenses
+
+ -- Fathi Boudra <fabo@debian.org>  Sat, 01 Mar 2008 20:13:39 +0100
+
+komparator (0.8-1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Mark Purcell <msp@debian.org>  Sat, 20 Oct 2007 12:17:11 +0100
+
+komparator (0.7-2) unstable; urgency=low
+
+  * Add menu file. (Closes: #442298)
+
+ -- Fathi Boudra <fboudra@free.fr>  Wed, 03 Oct 2007 19:05:49 +0200
+
+komparator (0.7-1) unstable; urgency=low
+
+  * New Upstream Release
+  * Added debian/komparator.1, thanks Daniel
+    - confusing jargon: "Left URL", "Right URL", "co-reference", etc.
+    (Closes: #422577)
+
+ -- Mark Purcell <msp@debian.org>  Mon, 03 Sep 2007 06:44:34 +0100
+
+komparator (0.5-1) unstable; urgency=low
+
+  * New upstream release
+  * Remove autoconf 2.60 patch, merged upstream
+
+ -- Fathi Boudra <fboudra@free.fr>  Sun, 17 Sep 2006 01:54:26 +0200
+
+komparator (0.4-1) unstable; urgency=low
+
+  * Initial release (Closes: #378749)
+
+ -- Fathi Boudra <fboudra@free.fr>  Tue,  1 Aug 2006 17:42:25 +0200
+

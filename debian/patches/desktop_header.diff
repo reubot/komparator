@@ -1,0 +1,13 @@
+Author: Pino Toscano <toscano.pino@tiscali.it>
+Description: remove xdg-open header from .desktop file
+ Not of actual use.
+Forwarded: no
+Last-Update: 2016-06-27
+
+--- a/src/komparator4.desktop
++++ b/src/komparator4.desktop
+@@ -1,4 +1,3 @@
+-#!/usr/bin/env xdg-open
+ [Desktop Entry]
+ Name=Komparator4
+ Name[x-test]=xxKomparator4xx

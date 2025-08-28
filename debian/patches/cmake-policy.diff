@@ -1,0 +1,15 @@
+Author: Pino Toscano <toscano.pino@tiscali.it>
+Description: Update cmake version & policy.
+ Set cmake_mininum_required to match kdelibs policy and enable newer cmake
+ policies.
+Last-Update: 2016-06-27
+Forwarded: no
+
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,4 +1,5 @@
+ project(KOMPARATOR4)
++cmake_minimum_required(VERSION 2.8.9)
+ find_package(KDE4 REQUIRED)
+ find_package(KDE4Internal REQUIRED)
+ find_package(LibKonq REQUIRED)
